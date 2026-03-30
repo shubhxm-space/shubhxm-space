@@ -23,7 +23,7 @@ I enjoy building clean, user-friendly web interfaces and exploring intelligent s
 * 🧩 Structured sections (Hero, About, Skills, Projects, Education, Contact)
 * 🎨 Clean layout using Flexbox & Grid
 * ⚡ Lightweight and fast (no frameworks)
-* 🔍 SEO optimized (meta tags, semantic HTML)
+* 🔍 SEO optimised (meta tags, semantic HTML)
 
 ---
 
@@ -49,7 +49,7 @@ I enjoy building clean, user-friendly web interfaces and exploring intelligent s
 
 ## 🔗 Live Demo
 
-> *(Add your deployed link here after hosting, e.g., GitHub Pages)*
+> *https://shubhxm-space.github.io/shubhxm-space/*
 
 ---
 
@@ -66,13 +66,13 @@ I enjoy building clean, user-friendly web interfaces and exploring intelligent s
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/shubhxm-space/your-repo-name.git
+git clone https://github.com/shubhxm-space/shubhxm-space.git
 ```
 
 2. Navigate to the project folder:
 
 ```bash
-cd your-repo-name
+cd shubhxm-space
 ```
 
 3. Open `index.html` in your browser:
