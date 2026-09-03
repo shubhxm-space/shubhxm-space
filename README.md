@@ -49,7 +49,7 @@ I enjoy building clean, user-friendly web interfaces and exploring intelligent s
 
 ## 🔗 Live Demo
 
-> *https://shubhxm-space.github.io/shubhxm-space/*
+> *https://shubhxm.qd.je*
 
 ---
 
